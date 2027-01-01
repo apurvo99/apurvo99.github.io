@@ -3,7 +3,13 @@ import re
 import requests
 import openpyxl
 
-EXCEL_FILE = "GREEN TV BRANDING December 2026 (3).xlsx"
+import glob
+
+xlsx_files = sorted(glob.glob("*.xlsx"))
+if not xlsx_files:
+    raise FileNotFoundError("No .xlsx file found in repository root.")
+EXCEL_FILE = xlsx_files[0]
+print(f"Using Excel file: {EXCEL_FILE}")
 YT_API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 FB_TOKEN = os.environ.get("FB_ACCESS_TOKEN", "").strip()
 
