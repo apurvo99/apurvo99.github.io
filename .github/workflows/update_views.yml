@@ -3,7 +3,7 @@ name: Update YT & FB Views
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 */6 * * *" # Runs every 6 hours
 
 jobs:
   update-views:
@@ -26,7 +26,7 @@ jobs:
           FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
         run: python update_views.py
 
-      - name: Commit updated Excel file
+      - name: git add "GREEN TV BRANDING December 2026 (3).xlsx"
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
