@@ -3,7 +3,7 @@ import re
 import requests
 import openpyxl
 
-EXCEL_FILE = "Green_TV_Branding_Dec_2026_updated.xlsx"
+EXCEL_FILE = "GREEN TV BRANDING December 2026 (3).xlsx"
 YT_API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 FB_TOKEN = os.environ.get("FB_ACCESS_TOKEN", "").strip()
 
