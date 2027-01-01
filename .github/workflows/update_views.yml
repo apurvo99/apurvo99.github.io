@@ -26,7 +26,7 @@ jobs:
           FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
         run: python update_views.py
 
-      - name: git add "GREEN TV BRANDING December 2026 (3).xlsx"
+      - name: git add "*.xlsx""
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
